@@ -1,0 +1,22 @@
+{
+  "name": "weather-node-cli-ts",
+  "version": "1.0.0",
+  "description": "A tiny CLI tool to fetch weather information for a specified city using the OpenWeatherMap API.",
+  "license": "ISC",
+  "author": "Pavel Yuruts",
+  "type": "module",
+  "main": "index.ts",
+  "bin": {
+    "weather": "./index.ts"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0"
+  }
+}
